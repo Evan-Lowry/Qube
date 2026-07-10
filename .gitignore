@@ -1,41 +1,41 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
 
-# dependencies
-node_modules/
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# CocoaPods / Carthage
+Pods/
+Carthage/Build/
 
-# Native
-.kotlin/
-*.orig.*
+# macOS
+.DS_Store
+*.pem
+
+# Secrets / signing
+.env*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
 
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+# IDE
+.idea/
+.vscode/
+.claude/
+*.swp
+*~
