@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Qube dark appearance app icon</title>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientTransform="translate(512 430) rotate(90) scale(650)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172D59"/>
+      <stop offset="0.58" stop-color="#091327"/>
+      <stop offset="1" stop-color="#030713"/>
+    </radialGradient>
+    <linearGradient id="top" x1="280" y1="250" x2="730" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7A8"/><stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <linearGradient id="left" x1="230" y1="360" x2="520" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31C5FF"/><stop offset="1" stop-color="#1855E8"/>
+    </linearGradient>
+    <linearGradient id="right" x1="510" y1="510" x2="810" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF805C"/><stop offset="1" stop-color="#D3286F"/>
+    </linearGradient>
+    <filter id="glow" x="130" y="100" width="770" height="820" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="26" stdDeviation="34" flood-color="#2F72FF" flood-opacity="0.28"/>
+    </filter>
+    <filter id="mark" x="285" y="285" width="480" height="500" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020713" flood-opacity="0.65"/>
+    </filter>
+    <clipPath id="t"><path d="M512 191L796 355L512 519L228 355Z"/></clipPath>
+    <clipPath id="l"><path d="M228 355L512 519V847L228 683Z"/></clipPath>
+    <clipPath id="r"><path d="M512 519L796 355V683L512 847Z"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <ellipse cx="512" cy="824" rx="295" ry="86" fill="#00030A" opacity="0.55"/>
+  <g filter="url(#glow)">
+    <path d="M512 191L796 355V683L512 847L228 683V355Z" fill="#050B18" stroke="#020611" stroke-width="30" stroke-linejoin="round"/>
+    <path d="M512 191L796 355L512 519L228 355Z" fill="url(#top)"/>
+    <path d="M228 355L512 519V847L228 683Z" fill="url(#left)"/>
+    <path d="M512 519L796 355V683L512 847Z" fill="url(#right)"/>
+    <g fill="none" stroke="#020713" stroke-opacity="0.34" stroke-width="12" stroke-linecap="round">
+      <g clip-path="url(#t)"><path d="M417.3 245.7L701.3 409.7M322.7 300.3L606.7 464.3M606.7 245.7L322.7 409.7M701.3 300.3L417.3 464.3"/></g>
+      <g clip-path="url(#l)"><path d="M322.7 409.7V737.7M417.3 464.3V792.3M228 464.3L512 628.3M228 573.7L512 737.7"/></g>
+      <g clip-path="url(#r)"><path d="M606.7 464.3V792.3M701.3 409.7V737.7M512 628.3L796 464.3M512 737.7L796 573.7"/></g>
+    </g>
+  </g>
+  <g filter="url(#mark)" fill="none" stroke="#F7FBFF" stroke-width="68" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="500" cy="514" r="156"/>
+    <path d="M592 606L688 702"/>
+  </g>
+</svg>

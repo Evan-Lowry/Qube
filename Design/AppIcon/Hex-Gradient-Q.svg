@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Qube hex gradient Q concept</title>
+  <desc>A continuous gradient hexagonal Q with a compact inset tail.</desc>
+  <defs>
+    <radialGradient id="background" cx="0" cy="0" r="1" gradientTransform="translate(512 400) rotate(90) scale(690)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B3C74"/>
+      <stop offset="0.56" stop-color="#0B1935"/>
+      <stop offset="1" stop-color="#030814"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="268" y1="270" x2="764" y2="758" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43CCFF"/>
+      <stop offset="0.30" stop-color="#2583FF"/>
+      <stop offset="0.51" stop-color="#7D70FF"/>
+      <stop offset="0.72" stop-color="#FFD138"/>
+      <stop offset="1" stop-color="#FF4D6B"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="304" y1="252" x2="650" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="120" y="110" width="790" height="810" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="25" stdDeviation="26" flood-color="#000510" flood-opacity="0.48"/>
+    </filter>
+    <filter id="softGlow" x="130" y="120" width="770" height="790" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <path d="M104 728L512 964L920 728M152 622L512 830L872 622" fill="none" stroke="#7FB0FF" stroke-opacity="0.055" stroke-width="2"/>
+
+  <!-- A low-opacity duplicate creates colour bloom without changing the silhouette. -->
+  <path d="M512 202L762 346V634L512 778L262 634V346Z" fill="none" stroke="url(#mark)" stroke-opacity="0.28" stroke-width="150" stroke-linejoin="round" filter="url(#softGlow)"/>
+
+  <g filter="url(#shadow)">
+    <!-- The hexagonal bowl keeps the cube association while reading as Q. -->
+    <path d="M512 202L762 346V634L512 778L262 634V346Z" fill="none" stroke="url(#mark)" stroke-width="118" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Compact inset slash: it finishes flush with the bowl instead of becoming a handle. -->
+    <path d="M586 588L672 674" fill="none" stroke="url(#mark)" stroke-width="62" stroke-linecap="square"/>
+
+    <!-- Restrained surface light preserves the polished feel at large sizes. -->
+    <path d="M512 225L728 350" fill="none" stroke="url(#highlight)" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

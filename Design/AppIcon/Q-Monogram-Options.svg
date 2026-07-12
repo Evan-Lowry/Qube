@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2520" viewBox="0 0 1600 2520">
+  <title>Qube Q monogram explorations</title>
+  <desc>Six vector directions for integrating the letter Q into the Qube app icon.</desc>
+  <defs>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1600" y2="2520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F9FD"/><stop offset="1" stop-color="#E8EDF6"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="100" y1="80" x2="920" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#214990"/><stop offset="0.5" stop-color="#10295B"/><stop offset="1" stop-color="#07142F"/>
+    </linearGradient>
+    <radialGradient id="night" cx="0" cy="0" r="1" gradientTransform="translate(512 420) rotate(90) scale(650)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#193667"/><stop offset="0.62" stop-color="#09152C"/><stop offset="1" stop-color="#030814"/>
+    </radialGradient>
+    <linearGradient id="top" x1="300" y1="250" x2="730" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8A8"/><stop offset="1" stop-color="#FFB817"/>
+    </linearGradient>
+    <linearGradient id="left" x1="230" y1="360" x2="520" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38C2FF"/><stop offset="1" stop-color="#1B5DDD"/>
+    </linearGradient>
+    <linearGradient id="right" x1="510" y1="510" x2="810" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7E60"/><stop offset="1" stop-color="#D32E6B"/>
+    </linearGradient>
+    <linearGradient id="rainbowQ" x1="250" y1="250" x2="790" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42C8FF"/><stop offset="0.38" stop-color="#287CFF"/><stop offset="0.64" stop-color="#FFCC32"/><stop offset="1" stop-color="#FF5068"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#20375F" flood-opacity="0.18"/>
+    </filter>
+    <filter id="cubeShadow" x="100" y="100" width="824" height="820" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="28" stdDeviation="25" flood-color="#02091C" flood-opacity="0.42"/>
+    </filter>
+    <filter id="markShadow" x="150" y="150" width="730" height="730" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#02091C" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="iconClip"><rect width="1024" height="1024" rx="188"/></clipPath>
+    <clipPath id="topClip"><path d="M512 191L796 355L512 519L228 355Z"/></clipPath>
+    <clipPath id="leftClip"><path d="M228 355L512 519V847L228 683Z"/></clipPath>
+    <clipPath id="rightClip"><path d="M512 519L796 355V683L512 847Z"/></clipPath>
+
+    <symbol id="cube" viewBox="0 0 1024 1024">
+      <g filter="url(#cubeShadow)">
+        <path d="M512 191L796 355V683L512 847L228 683V355Z" fill="#08162F" stroke="#061127" stroke-width="28" stroke-linejoin="round"/>
+        <path d="M512 191L796 355L512 519L228 355Z" fill="url(#top)"/>
+        <path d="M228 355L512 519V847L228 683Z" fill="url(#left)"/>
+        <path d="M512 519L796 355V683L512 847Z" fill="url(#right)"/>
+        <g fill="none" stroke="#0B1730" stroke-opacity="0.19" stroke-width="12" stroke-linecap="round">
+          <g clip-path="url(#topClip)"><path d="M417.3 245.7L701.3 409.7M322.7 300.3L606.7 464.3M606.7 245.7L322.7 409.7M701.3 300.3L417.3 464.3"/></g>
+          <g clip-path="url(#leftClip)"><path d="M322.7 409.7V737.7M417.3 464.3V792.3M228 464.3L512 628.3M228 573.7L512 737.7"/></g>
+          <g clip-path="url(#rightClip)"><path d="M606.7 464.3V792.3M701.3 409.7V737.7M512 628.3L796 464.3M512 737.7L796 573.7"/></g>
+        </g>
+      </g>
+    </symbol>
+
+    <symbol id="miniCube" viewBox="0 0 420 420">
+      <path d="M210 34L370 126L210 218L50 126Z" fill="url(#top)" stroke="#07142F" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M50 126L210 218V402L50 310Z" fill="url(#left)" stroke="#07142F" stroke-width="16" stroke-linejoin="round"/>
+      <path d="M210 218L370 126V310L210 402Z" fill="url(#right)" stroke="#07142F" stroke-width="16" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+
+  <rect width="1600" height="2520" fill="url(#sheet)"/>
+  <text x="80" y="72" fill="#12213E" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="42" font-weight="700">Qube · Q explorations</text>
+  <text x="1520" y="72" text-anchor="end" fill="#62708B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="23">Vector concepts · current icon unchanged</text>
+
+  <!-- A · Carved -->
+  <g transform="translate(80 110) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#navy)"/>
+      <use href="#cube" width="1024" height="1024"/>
+      <g fill="none" stroke="#0A1834" stroke-width="54" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="507" cy="548" r="118"/>
+        <path d="M579 620L662 703"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" stroke-opacity="0.19" stroke-width="5" stroke-linecap="round">
+        <circle cx="507" cy="548" r="118"/><path d="M579 620L662 703"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- B · Sticker signature -->
+  <g transform="translate(840 110) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#navy)"/>
+      <use href="#cube" width="1024" height="1024"/>
+      <path d="M598 521L692 467L786 521V630L692 684L598 630Z" fill="#0A1834" opacity="0.91"/>
+      <g fill="none" stroke="#F7FAFF" stroke-width="27" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="687" cy="572" r="50"/><path d="M718 603L756 641"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- C · Colour-built Q -->
+  <g transform="translate(80 900) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#night)"/>
+      <circle cx="490" cy="490" r="238" fill="none" stroke="#2A477C" stroke-opacity="0.22" stroke-width="138"/>
+      <g filter="url(#markShadow)" fill="none" stroke="url(#rainbowQ)" stroke-width="126" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="490" cy="490" r="226"/>
+        <path d="M628 628L784 784"/>
+      </g>
+      <path d="M357 307A226 226 0 0 1 602 294" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- D · Hex Q -->
+  <g transform="translate(840 900) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#night)"/>
+      <path d="M512 206L760 349V635L512 778L264 635V349Z" fill="none" stroke="#F7FAFF" stroke-width="104" stroke-linecap="round" stroke-linejoin="round" filter="url(#markShadow)"/>
+      <path d="M620 654L778 812" fill="none" stroke="#2782FF" stroke-width="112" stroke-linecap="round" filter="url(#markShadow)"/>
+      <path d="M512 231L723 353" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- E · Soft square Q -->
+  <g transform="translate(80 1690) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#navy)"/>
+      <rect x="270" y="260" width="484" height="484" rx="168" fill="none" stroke="#F8FAFF" stroke-width="106" filter="url(#markShadow)"/>
+      <path d="M617 607L772 762" fill="none" stroke="#FFB928" stroke-width="108" stroke-linecap="round" filter="url(#markShadow)"/>
+      <rect x="324" y="314" width="376" height="376" rx="116" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+    </g>
+  </g>
+
+  <!-- F · Cube in orbit -->
+  <g transform="translate(840 1690) scale(.6640625)" filter="url(#cardShadow)">
+    <g clip-path="url(#iconClip)">
+      <rect width="1024" height="1024" fill="url(#navy)"/>
+      <g transform="translate(302 282)"><use href="#miniCube" width="420" height="420"/></g>
+      <g fill="none" stroke="#F8FAFF" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" filter="url(#markShadow)">
+        <circle cx="500" cy="500" r="300"/>
+        <path d="M681 681L800 800"/>
+      </g>
+      <circle cx="814" cy="814" r="34" fill="#43C7FF"/>
+    </g>
+  </g>
+
+  <g fill="#152441" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="32" font-weight="700">
+    <text x="80" y="835">A · Carved</text>
+    <text x="840" y="835">B · Sticker signature</text>
+    <text x="80" y="1625">C · Colour-built Q</text>
+    <text x="840" y="1625">D · Hex Q</text>
+    <text x="80" y="2415">E · Soft square Q</text>
+    <text x="840" y="2415">F · Cube in orbit</text>
+  </g>
+  <g fill="#6B7890" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22">
+    <text x="80" y="870">Integrated, quieter, dimensional</text>
+    <text x="840" y="870">Cube first; Q as a small detail</text>
+    <text x="80" y="1660">Boldest standalone brand mark</text>
+    <text x="840" y="1660">Geometric and cube-adjacent</text>
+    <text x="80" y="2450">Friendly, simple, less literal</text>
+    <text x="840" y="2450">Smart-cube / connection story</text>
+  </g>
+</svg>

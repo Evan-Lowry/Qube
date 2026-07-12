@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Qube app icon</title>
+  <desc>An isometric smart cube carrying a bold Q monogram.</desc>
+  <defs>
+    <linearGradient id="background" x1="128" y1="64" x2="896" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#183B7A"/>
+      <stop offset="0.48" stop-color="#102859"/>
+      <stop offset="1" stop-color="#07142F"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="translate(512 410) rotate(90) scale(570)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#568DFF" stop-opacity="0.25"/>
+      <stop offset="0.58" stop-color="#2A5FCC" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#07142F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFace" x1="331" y1="270" x2="670" y2="476" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8B0"/>
+      <stop offset="0.52" stop-color="#FFD83D"/>
+      <stop offset="1" stop-color="#FFB81C"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="250" y1="384" x2="523" y2="779" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36B8FF"/>
+      <stop offset="0.55" stop-color="#1685F8"/>
+      <stop offset="1" stop-color="#2462DD"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="513" y1="502" x2="795" y2="681" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7B5F"/>
+      <stop offset="0.55" stop-color="#F24A5D"/>
+      <stop offset="1" stop-color="#C83267"/>
+    </linearGradient>
+    <linearGradient id="qStroke" x1="350" y1="350" x2="700" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8F1FF"/>
+    </linearGradient>
+    <filter id="cubeShadow" x="120" y="110" width="784" height="790" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="32" stdDeviation="30" flood-color="#02091C" flood-opacity="0.46"/>
+    </filter>
+    <filter id="qShadow" x="285" y="285" width="480" height="500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#06132E" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="topClip">
+      <path d="M512 191L796 355L512 519L228 355Z"/>
+    </clipPath>
+    <clipPath id="leftClip">
+      <path d="M228 355L512 519V847L228 683Z"/>
+    </clipPath>
+    <clipPath id="rightClip">
+      <path d="M512 519L796 355V683L512 847Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Full-bleed artwork: iOS applies the platform corner mask. -->
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <rect width="1024" height="1024" fill="url(#halo)"/>
+
+  <!-- Quiet depth cues which remain inside Apple's safe icon area. -->
+  <path d="M90 738L512 982L934 738" fill="none" stroke="#82A9FF" stroke-opacity="0.06" stroke-width="2"/>
+  <path d="M128 648L512 870L896 648" fill="none" stroke="#82A9FF" stroke-opacity="0.055" stroke-width="2"/>
+  <ellipse cx="512" cy="824" rx="290" ry="84" fill="#020A1E" opacity="0.24"/>
+
+  <g filter="url(#cubeShadow)">
+    <!-- The three faces share one outline so the mark stays crisp at small sizes. -->
+    <path d="M512 191L796 355V683L512 847L228 683V355Z" fill="#08162F" stroke="#071329" stroke-width="28" stroke-linejoin="round"/>
+    <path d="M512 191L796 355L512 519L228 355Z" fill="url(#topFace)"/>
+    <path d="M228 355L512 519V847L228 683Z" fill="url(#leftFace)"/>
+    <path d="M512 519L796 355V683L512 847Z" fill="url(#rightFace)"/>
+
+    <!-- Subtle 3 x 3 cube grid, clipped per face. -->
+    <g fill="none" stroke="#101A32" stroke-opacity="0.20" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <g clip-path="url(#topClip)">
+        <path d="M417.3 245.7L701.3 409.7M322.7 300.3L606.7 464.3M606.7 245.7L322.7 409.7M701.3 300.3L417.3 464.3"/>
+      </g>
+      <g clip-path="url(#leftClip)">
+        <path d="M322.7 409.7V737.7M417.3 464.3V792.3M228 464.3L512 628.3M228 573.7L512 737.7"/>
+      </g>
+      <g clip-path="url(#rightClip)">
+        <path d="M606.7 464.3V792.3M701.3 409.7V737.7M512 628.3L796 464.3M512 737.7L796 573.7"/>
+      </g>
+    </g>
+
+    <!-- Edge lighting gives the simple vector geometry a tactile finish. -->
+    <path d="M512 206L778 359" fill="none" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="5" stroke-linecap="round"/>
+    <path d="M244 363V672L507 824" fill="none" stroke="#99DAFF" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M780 367V672" fill="none" stroke="#FFB5A8" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- The monogram is intentionally oversized for legibility at 60 px. -->
+  <g filter="url(#qShadow)" fill="none" stroke="url(#qStroke)" stroke-width="68" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="500" cy="514" r="156"/>
+    <path d="M592 606L688 702"/>
+  </g>
+  <circle cx="500" cy="514" r="156" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4"/>
+</svg>

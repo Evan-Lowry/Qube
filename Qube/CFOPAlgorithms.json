@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "oll-1",
+    "name": "OLL 1: Sune",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U R U2 R'"
+    ],
+    "setupFacelets": "RUFUUUUULBBURRRRRRBFUFFFFFFDDDDDDDDDFRRLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "oll-2",
+    "name": "OLL 2: Antisune",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R' U' R U' R'",
+      "R U R' U R U2 R'",
+      "L' U' L U' L' U2 L"
+    ],
+    "setupFacelets": "FUUUUURUBULLRRRRRRUFLFFFFFFDDDDDDDDDUBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "oll-3",
+    "name": "OLL 3: Cross",
+    "category": "OLL",
+    "algorithms": [
+      "F R U R' U' R U R' U' R U R' U' F'"
+    ],
+    "setupFacelets": "BUBUUUFUFLRLRRRRRRUFUFFFFFFDDDDDDDDDRLRLLLLLLUBUBBBBBB"
+  },
+  {
+    "id": "oll-4",
+    "name": "OLL 4: Wheel",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 U' R2 U' R2 U2 R"
+    ],
+    "setupFacelets": "FULUUUBULBRFRRRRRRRBUFFFFFFDDDDDDDDDUFULLLLLLULRBBBBBB"
+  },
+  {
+    "id": "oll-5",
+    "name": "OLL 5: headlights",
+    "category": "OLL",
+    "algorithms": [
+      "R2 D' R U2 R' D R U2 R"
+    ],
+    "setupFacelets": "RUBUUUUUUBRLRRRRRRFFRFFFFFFDDDDDDDDDFLLLLLLLLUBUBBBBBB"
+  },
+  {
+    "id": "oll-6",
+    "name": "OLL 6: Chameleon",
+    "category": "OLL",
+    "algorithms": [
+      "r U R' U' r' F R F'"
+    ],
+    "setupFacelets": "FUUUUBRRURDBRRRRRRUUFFFFFFFDDDDDDDUDLLBLLLLLLLBUBBBBFB"
+  },
+  {
+    "id": "oll-7",
+    "name": "OLL 7: Bowtie",
+    "category": "OLL",
+    "algorithms": [
+      "F' r U R' U' r' F R"
+    ],
+    "setupFacelets": "FUUUUBUUBRDBRRRRRRFFUFFUFFFDDDDDDDRDULLLLLLLLLBRBBBBFB"
+  },
+  {
+    "id": "oll-8",
+    "name": "OLL 8: Runway",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 F R F' U2 R' F R F'"
+    ],
+    "setupFacelets": "BLFBUFRRRUUURRRRRRFUBFFFFFFDDDDDDDDDUUULLLLLLLULBBBBBB"
+  },
+  {
+    "id": "oll-9",
+    "name": "OLL 9: Zamboni",
+    "category": "OLL",
+    "algorithms": [
+      "F R U R' U' F' f R U R' U' f'"
+    ],
+    "setupFacelets": "BLRBUFFRRFUBRRRRRRLUUFFFFFFDDDDDDDDDUUULLLLLLUULBBBBBB"
+  },
+  {
+    "id": "oll-10",
+    "name": "OLL 10: Anti-Mouse",
+    "category": "OLL",
+    "algorithms": [
+      "r' R2 U R' U r U2 r' U R' r"
+    ],
+    "setupFacelets": "FRLFUUUUBRLURRRRRRRFUFFFFBFDUDDDDDDDLDFLLLLLLBUUBBBBBB"
+  },
+  {
+    "id": "oll-11",
+    "name": "OLL 11: Mouse",
+    "category": "OLL",
+    "algorithms": [
+      "l L2 U' L U' l' U2 l U' M'"
+    ],
+    "setupFacelets": "RLFUUFBUUFDRRRRRRRUFLFFFFBFDUDDDDDDDURLLLLLLLUUBBBBBBB"
+  },
+  {
+    "id": "oll-12",
+    "name": "OLL 12: Slash",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U R' F R F' U2 R' F R F'"
+    ],
+    "setupFacelets": "UBFFULFRULURRRRRRRLUBFFFFFFDDDDDDDDDBUULLLLLLUURBBBBBB"
+  },
+  {
+    "id": "oll-13",
+    "name": "OLL 13: Crown",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 F R F' U2 M' U R U' r'"
+    ],
+    "setupFacelets": "RLUBUBRUUFDBRRRRRRFFLFFFFFFDDDDDDDRDUUULLLLLLLUBBBBBUB"
+  },
+  {
+    "id": "oll-14",
+    "name": "OLL 14: Bunny",
+    "category": "OLL",
+    "algorithms": [
+      "M U R U R' U' M' R' F R F'"
+    ],
+    "setupFacelets": "UUUFUFFRRUDFRRRRRRLUBFFFFUFDLDDDDDDDLUULLLLLLRBBBBBBBB"
+  },
+  {
+    "id": "oll-15",
+    "name": "OLL 15: Couch",
+    "category": "OLL",
+    "algorithms": [
+      "R' U' F U R U' R' F' R"
+    ],
+    "setupFacelets": "BUUBUULFURRBRRRRRRUUFFFFFFFDDDDDDDDDRUFLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "oll-16",
+    "name": "OLL 16: Anti-Couch",
+    "category": "OLL",
+    "algorithms": [
+      "R U B' U' R' U R B R'"
+    ],
+    "setupFacelets": "LBUFUUFUUFRRRRRRRRULLFFFFFFDDDDDDDDDBURLLLLLLBUUBBBBBB"
+  },
+  {
+    "id": "oll-17",
+    "name": "OLL 17: Anti-P",
+    "category": "OLL",
+    "algorithms": [
+      "f' L' U' L U f"
+    ],
+    "setupFacelets": "UFLUUBUULUUURRRRRRRRFFFFFFFDDDDDDDDDBLFLLLLLLBURBBBBBB"
+  },
+  {
+    "id": "oll-18",
+    "name": "OLL 18: p",
+    "category": "OLL",
+    "algorithms": [
+      "f R U R' U' f'"
+    ],
+    "setupFacelets": "RFUBUURUUFRBRRRRRRFLLFFFFFFDDDDDDDDDUUULLLLLLLUBBBBBBB"
+  },
+  {
+    "id": "oll-19",
+    "name": "OLL 19: Wario",
+    "category": "OLL",
+    "algorithms": [
+      "R' U' R U' R' U R U R y R' F' R"
+    ],
+    "setupFacelets": "UFBUURFUUFUUFRLFRFUBLFFLLLLDDDDDBDDDLLRDLRBBBRUBBBFRRR"
+  },
+  {
+    "id": "oll-20",
+    "name": "OLL 20: Mario",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U R U' R' U' R' F R F'"
+    ],
+    "setupFacelets": "RUUUUFURLUURRRRRRRLUFFFFFFFDDDDDDDDDFBBLLLLLLBLUBBBBBB"
+  },
+  {
+    "id": "oll-21",
+    "name": "OLL 21: Breakneck",
+    "category": "OLL",
+    "algorithms": [
+      "F R U R' U' R U R' U' F'"
+    ],
+    "setupFacelets": "BURUUFFBRFUBRRRRRRLUUFFFFFFDDDDDDDDDULULLLLLLURLBBBBBB"
+  },
+  {
+    "id": "oll-22",
+    "name": "OLL 22: Anti-Breakneck",
+    "category": "OLL",
+    "algorithms": [
+      "F' L' U' L U L' U' L U F"
+    ],
+    "setupFacelets": "LUBFUULBFURURRRRRRUURFFFFFFDDDDDDDDDBUFLLLLLLRLUBBBBBB"
+  },
+  {
+    "id": "oll-23",
+    "name": "OLL 23: Frying Pan",
+    "category": "OLL",
+    "algorithms": [
+      "l' U' L U' L' U L U' L' U2 l"
+    ],
+    "setupFacelets": "BUBUUBFUFUDURRRRRRLFRFFFFFFDDDDDDDLDURULLLLLLRBLBBBBUB"
+  },
+  {
+    "id": "oll-24",
+    "name": "OLL 24: Anti-Frying Pan",
+    "category": "OLL",
+    "algorithms": [
+      "r U R' U R U' R' U R U2 r'"
+    ],
+    "setupFacelets": "BUBBUUFUFULURRRRRRLFRFFFFFFDDDDDDDRDUDULLLLLLRBLBBBBUB"
+  },
+  {
+    "id": "oll-25",
+    "name": "OLL 25: Right back squeezy",
+    "category": "OLL",
+    "algorithms": [
+      "R B' R2 F R2 B R2 F' R"
+    ],
+    "setupFacelets": "RRFUUFRUBUUURRRRRRUBLFFFFFFDDDDDDDDDFLBLLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "oll-26",
+    "name": "OLL 26: Right front squeezy",
+    "category": "OLL",
+    "algorithms": [
+      "R' F R2 B' R2 F' R2 B R'"
+    ],
+    "setupFacelets": "RUFUUBRRBUUURRRRRRUULFFFFFFDDDDDDDDDFLBLLLLLLLFUBBBBBB"
+  },
+  {
+    "id": "oll-27",
+    "name": "OLL 27: City",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 F R F' R U2 R'",
+      "R U R' U' x D' R' U R E' z'"
+    ],
+    "setupFacelets": "URRBUUBUUBLURRRRRRUFRFFFFFFDDDDDDDDDFULLLLLLLFULBBBBBB"
+  },
+  {
+    "id": "oll-28",
+    "name": "OLL 28: Seein' Headlights",
+    "category": "OLL",
+    "algorithms": [
+      "R' U' R' F R F' U R"
+    ],
+    "setupFacelets": "UULFULUULUUURRRRRRRRFFFFFFFDDDDDDDDDBUFLLLLLLBBRBBBBBB"
+  },
+  {
+    "id": "oll-29",
+    "name": "OLL 29: Tying Shoelaces",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U' R' F R F'"
+    ],
+    "setupFacelets": "FFUUUURRURBBRRRRRRUUFFFFFFFDDDDDDDDDLLBLLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "oll-30",
+    "name": "OLL 30: Suit up",
+    "category": "OLL",
+    "algorithms": [
+      "F R U R' U' F'"
+    ],
+    "setupFacelets": "RFUUUURRUFBBRRRRRRFULFFFFFFDDDDDDDDDULULLLLLLLUBBBBBBB"
+  },
+  {
+    "id": "oll-31",
+    "name": "OLL 31: Highway",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 U' R U' R' U2 F R F'"
+    ],
+    "setupFacelets": "FUBFURLULUUURRRRRRBBFFFFFFFDDDDDDDDDUUULLLLLLRLRBBBBBB"
+  },
+  {
+    "id": "oll-32",
+    "name": "OLL 32: Streetlights",
+    "category": "OLL",
+    "algorithms": [
+      "r U r' U R U' R' U R U' R' r U' r'"
+    ],
+    "setupFacelets": "BUBUURFUFUFUBRRRRRLFRFFDFFFDDDDDDDRDULULLLLLLRBLBBBBUB"
+  },
+  {
+    "id": "oll-33",
+    "name": "OLL 33: Bottlecap",
+    "category": "OLL",
+    "algorithms": [
+      "F U R U' R' U R U' R' F'"
+    ],
+    "setupFacelets": "LFBUUULRFUBURRRRRRUURFFFFFFDDDDDDDDDBLFLLLLLLRUUBBBBBB"
+  },
+  {
+    "id": "oll-34",
+    "name": "OLL 34: Rice Cooker",
+    "category": "OLL",
+    "algorithms": [
+      "R' U' R U' R' U F' U F R"
+    ],
+    "setupFacelets": "BULLURFULUUURRRRRRUFFFFFFFFDDDDDDDDDRURLLLLLLBBUBBBBBB"
+  },
+  {
+    "id": "oll-35",
+    "name": "OLL 35: RBWAS",
+    "category": "OLL",
+    "algorithms": [
+      "r' U2 R U R' U r"
+    ],
+    "setupFacelets": "RUFFUUBUULLURRRRRRRFBFFFFUFDRDDDDDDDFDULLLLLLLBUBBBBBB"
+  },
+  {
+    "id": "oll-36",
+    "name": "OLL 36: RFWAS",
+    "category": "OLL",
+    "algorithms": [
+      "r U2 R' U' R U' r'"
+    ],
+    "setupFacelets": "FUUBUURUBULLRRRRRRUFLFFFFFFDDDDDDDRDUDBLLLLLLFBRBBBBUB"
+  },
+  {
+    "id": "oll-37",
+    "name": "OLL 37: Fung",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' F' U' F U R U2 R'"
+    ],
+    "setupFacelets": "BBUUUUULFLRRRRRRRRRUUFFFFFFDDDDDDDDDUFFLLLLLLBULBBBBBB"
+  },
+  {
+    "id": "oll-38",
+    "name": "OLL 38: Anti-Fung",
+    "category": "OLL",
+    "algorithms": [
+      "R' F R U R' U' F' U R"
+    ],
+    "setupFacelets": "ULBUUUFFURRLRRRRRRLUFFFFFFFDDDDDDDDDBBULLLLLLUURBBBBBB"
+  },
+  {
+    "id": "oll-39",
+    "name": "OLL 39: Lightning",
+    "category": "OLL",
+    "algorithms": [
+      "r U R' U R U2 r'"
+    ],
+    "setupFacelets": "RUFUUBUULBDURRRRRRBFUFFFFFFDDDDDDDLDFRRLLLLLLLBUBBBBUB"
+  },
+  {
+    "id": "oll-40",
+    "name": "OLL 40: Reverse Lightning",
+    "category": "OLL",
+    "algorithms": [
+      "l' U' L U' L' U2 l"
+    ],
+    "setupFacelets": "FULBUURUULLFRRRRRRUFBFFFFFFDDDDDDDRDUDBLLLLLLUBRBBBBUB"
+  },
+  {
+    "id": "oll-41",
+    "name": "OLL 41: Downstairs",
+    "category": "OLL",
+    "algorithms": [
+      "F' L' U' L U F y F R U R' U' F'"
+    ],
+    "setupFacelets": "ULLUURRUBRUURRLFFFFFUFFBLLLDDDDDDDDDFBULLRBBBBULBBFRRR"
+  },
+  {
+    "id": "oll-42",
+    "name": "OLL 42: Upstairs",
+    "category": "OLL",
+    "algorithms": [
+      "F R U R' U' F' U F R U R' U' F'"
+    ],
+    "setupFacelets": "LLUFUUFURUBBRRRRRRURBFFFFFFDDDDDDDDDUURLLLLLLLUFBBBBBB"
+  },
+  {
+    "id": "oll-43",
+    "name": "OLL 43: Kite",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U' R' F R2 U R' U' F'"
+    ],
+    "setupFacelets": "FURUUFBBUFUBRRRRRRUULFFFFFFDDDDDDDDDULLLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "oll-44",
+    "name": "OLL 44: Anti-Kite",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U R' F R F' R U2 R'"
+    ],
+    "setupFacelets": "BBUUURRUFLUBRRRRRRFFUFFFFFFDDDDDDDDDRLULLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "oll-45",
+    "name": "OLL 45: Fish Salad",
+    "category": "OLL",
+    "algorithms": [
+      "R U2 R2 F R F' R U2 R'"
+    ],
+    "setupFacelets": "URRBUUBUUBLURRRRRRUFRFFFFFFDDDDDDDDDFULLLLLLLFULBBBBBB"
+  },
+  {
+    "id": "oll-46",
+    "name": "OLL 46: Mounted Fish",
+    "category": "OLL",
+    "algorithms": [
+      "F R U' R' U' R U R' F'"
+    ],
+    "setupFacelets": "UUFUUFBBUBUURRRRRRUURFFFFFFDDDDDDDDDRRLLLLLLLLLFBBBBBB"
+  },
+  {
+    "id": "oll-47",
+    "name": "OLL 47: Gun",
+    "category": "OLL",
+    "algorithms": [
+      "F U R U' R2 F' R U R U' R'"
+    ],
+    "setupFacelets": "FFBUUUURLBBURRRRRRRUUFFFFFFDDDDDDDDDLLFLLLLLLRUUBBBBBB"
+  },
+  {
+    "id": "oll-48",
+    "name": "OLL 48: Anti-Gun",
+    "category": "OLL",
+    "algorithms": [
+      "R' F R U R' F' R y' R U' R'"
+    ],
+    "setupFacelets": "BRFUUULBUBLRLRBBBBULRRFFRRRDDDDDDDDDUFFRLFFFFUULUBBLLL"
+  },
+  {
+    "id": "oll-49",
+    "name": "OLL 49: Squeegee",
+    "category": "OLL",
+    "algorithms": [
+      "R' F' R L' U' L U R' F R"
+    ],
+    "setupFacelets": "UFFUUUBLLBRURRRRRRRUUFFFFFFDDDDDDDDDRBULLLLLLLUFBBBBBB"
+  },
+  {
+    "id": "oll-50",
+    "name": "OLL 50: Anti-Squeegee",
+    "category": "OLL",
+    "algorithms": [
+      "r U r' R U R' U' r U' r'"
+    ],
+    "setupFacelets": "FUUUURRUBUFLBRRRRRUFLFFDFFFDDDDDDDRDULBLLLLLLFBRBBBBUB"
+  },
+  {
+    "id": "oll-51",
+    "name": "OLL 51: Spotted Chameleon",
+    "category": "OLL",
+    "algorithms": [
+      "M U R U R' U' R' F R F' M'"
+    ],
+    "setupFacelets": "UUUDURFURUUFRRRRRRLFBFFFFUFDLDDDDDDDLFULLLLLLRBBBBBBBB"
+  },
+  {
+    "id": "oll-52",
+    "name": "OLL 52: Anti-Spotted Chameleon",
+    "category": "OLL",
+    "algorithms": [
+      "r' U2 R U R' U r R U2 R' U' R U' R'"
+    ],
+    "setupFacelets": "UUUFUUFUFUBRRRRRRRLFRFFFFUFDLDDDDDDDLDULLLLLLBRBBBBBBB"
+  },
+  {
+    "id": "oll-53",
+    "name": "OLL 53: Awkward Fish",
+    "category": "OLL",
+    "algorithms": [
+      "R' M2 U' F' U F r U' M'"
+    ],
+    "setupFacelets": "UUUDUDLLLBFRRRRRRRUUUFFFFUFDRDDDDDUDRBFLLLLLLBBFBBBBFB"
+  },
+  {
+    "id": "oll-54",
+    "name": "OLL 54: Lefty Awkward Fish",
+    "category": "OLL",
+    "algorithms": [
+      "r' R2 y R U R' U' y' R' U M'"
+    ],
+    "setupFacelets": "UUUFUFRURFDLRRRRRRUFUUFFFUFDLDDDDDDDLLBLLRLLLFBBBBBBBB"
+  },
+  {
+    "id": "oll-55",
+    "name": "OLL 55: Stealth",
+    "category": "OLL",
+    "algorithms": [
+      "r U R' U' r' R U R U' R'"
+    ],
+    "setupFacelets": "UUUUUBUUURDRRRRRRRFFFFFFFFFDDDDDDDBDLLLLLLLLLBRBBBBBUB"
+  },
+  {
+    "id": "oll-56",
+    "name": "OLL 56: Mummy",
+    "category": "OLL",
+    "algorithms": [
+      "R U R' U' M' U R U' r'"
+    ],
+    "setupFacelets": "UBUUUUUUURBRRRRRRRFFFFFFFFFDDDDDDDRDLLLLLLLLLBDBBBBBUB"
+  },
+  {
+    "id": "oll-57",
+    "name": "OLL 57: X",
+    "category": "OLL",
+    "algorithms": [
+      "M U R U R' U' M2 U R U' r'"
+    ],
+    "setupFacelets": "UUUBUFUUUFDFRRRRRRLFLFFFFUFDLDDDDDRDBDBLLLLLLRBRBBBBUB"
+  },
+  {
+    "id": "pll-1",
+    "name": "H perm",
+    "category": "PLL",
+    "algorithms": [
+      "M2 U M2 U2 M2 U M2",
+      "M2 U' M2 U2 M2 U' M2"
+    ],
+    "setupFacelets": "UUUUUUUUURLRRRRRRRFBFFFFFFFDDDDDDDDDLRLLLLLLLBFBBBBBBB"
+  },
+  {
+    "id": "pll-2",
+    "name": "U perm a",
+    "category": "PLL",
+    "algorithms": [
+      "R2 U R U R' U' R' U' R' U R'",
+      "R U' R U R U R U' R' U' R2",
+      "M2 U M U2 M' U M2",
+      "R2 U' R' U' R U R U R U' R"
+    ],
+    "setupFacelets": "UUUUUUUUURFRRRRRRRFLFFFFFFFDDDDDDDDDLRLLLLLLLBBBBBBBBB"
+  },
+  {
+    "id": "pll-3",
+    "name": "U perm b",
+    "category": "PLL",
+    "algorithms": [
+      "R2 U R U R' U' R' U' R' U R'",
+      "R U' R U R U R U' R' U' R2",
+      "L' U L' U' L' U' L' U L U L2",
+      "M2 U' M U2 M' U' M2"
+    ],
+    "setupFacelets": "UUUUUUUUURFRRRRRRRFLFFFFFFFDDDDDDDDDLRLLLLLLLBBBBBBBBB"
+  },
+  {
+    "id": "pll-4",
+    "name": "Z perm",
+    "category": "PLL",
+    "algorithms": [
+      "M2 U M2 U M' U2 M2 U2 M'",
+      "M2 U M2 U M U2 M2 U2 M",
+      "M2 U' M2 U' M' U2 M2 U2 M'"
+    ],
+    "setupFacelets": "UUUUUUUUULBLRRRRRRBLBFFFFFFDDDDDDDDDRFRLLLLLLFRFBBBBBB"
+  },
+  {
+    "id": "pll-5",
+    "name": "A perm a",
+    "category": "PLL",
+    "algorithms": [
+      "x R2 D2 R U R' D2 R U' R x'",
+      "x R' U R' D2 R U' R' D2 R2 x'",
+      "R' F R' B2 R F' R' B2 R2",
+      "x R' U R' D2 R U' R' D2 R2"
+    ],
+    "setupFacelets": "UUUUUUUUUBRBRRRRRRFFRFFFFFFDDDDDDDDDRLLLLLLLLLBFBBBBBB"
+  },
+  {
+    "id": "pll-6",
+    "name": "A perm b",
+    "category": "PLL",
+    "algorithms": [
+      "x R2 D2 R U R' D2 R U' R x'",
+      "x R' U R' D2 R U' R' D2 R2 x'",
+      "R B' R F2 R' B R F2 R2",
+      "x R2 D2 R U R' D2 R U' R"
+    ],
+    "setupFacelets": "UUUUUUUUUBRBRRRRRRFFRFFFFFFDDDDDDDDDRLLLLLLLLLBFBBBBBB"
+  },
+  {
+    "id": "pll-7",
+    "name": "E perm",
+    "category": "PLL",
+    "algorithms": [
+      "x' R U' R' D R U R' D' R U R' D R U' R' D' x"
+    ],
+    "setupFacelets": "UUUUUUUUUBRFRRRRRRLFRFFFFFFDDDDDDDDDFLBLLLLLLRBLBBBBBB"
+  },
+  {
+    "id": "pll-8",
+    "name": "F perm",
+    "category": "PLL",
+    "algorithms": [
+      "R' U2 R' d' R' F' R2 U' R' U R' F R U' F",
+      "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R"
+    ],
+    "setupFacelets": "UUUBUUUUULBFLRFFFFFLBFFBLLLDDDDDDDDDBRLULLBBBRRRRBFRRR"
+  },
+  {
+    "id": "pll-9",
+    "name": "G perm a",
+    "category": "PLL",
+    "algorithms": [
+      "R L U2 R' L' y' R' U L' U2 R U' L",
+      "R U R' U' R' F R2 U R' U' R' F' R F R F'"
+    ],
+    "setupFacelets": "UUUUUUUUULFFLRRBBBBRBBFFRRRDDDDDDDDDFLRRLLFFFRBLFBBLLL"
+  },
+  {
+    "id": "pll-10",
+    "name": "G perm b",
+    "category": "PLL",
+    "algorithms": [
+      "R' U' R U D' R2 U R' U R U' R U' R2 D"
+    ],
+    "setupFacelets": "UUUUUUUUUBFFRRRRRRFBRFFFFFFDDDDDDDDDLRLLLLLLLRLBBBBBBB"
+  },
+  {
+    "id": "pll-11",
+    "name": "G perm c",
+    "category": "PLL",
+    "algorithms": [
+      "L' R' U2 L R y L U' R U2 L' U R'"
+    ],
+    "setupFacelets": "UUUUUUUUULRFRRLFFFBLBFFBLLLDDDDDDDDDFFRLLRBBBRBLBBFRRR"
+  },
+  {
+    "id": "pll-12",
+    "name": "G perm d",
+    "category": "PLL",
+    "algorithms": [
+      "R U R' F2 D' L U' L' U L' D F2"
+    ],
+    "setupFacelets": "UUUUUUUUURRLRRRRRRLBFFFFFFFDDDDDDDDDBFBLLLLLLFLRBBBBBB"
+  },
+  {
+    "id": "pll-13",
+    "name": "J perm a",
+    "category": "PLL",
+    "algorithms": [
+      "R U R' F' R U R' U' R' F R2 U' R'",
+      "R' U2 R U R' U2 L U' R U L'",
+      "x R2 F R F' R U2 r' U r U2 x'",
+      "R' U L' U2 R U' R' U2 R L"
+    ],
+    "setupFacelets": "UUUUUUUUURLLRRRRRRLFFFFFFFFDDDDDDDDDBBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "pll-14",
+    "name": "J perm b",
+    "category": "PLL",
+    "algorithms": [
+      "R U R' F' R U R' U' R' F R2 U' R'",
+      "R U2 R' U' R U2 L' U R' U' L"
+    ],
+    "setupFacelets": "UUUUUUUUURLLRRRRRRLFFFFFFFFDDDDDDDDDBBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "pll-15",
+    "name": "N perm a",
+    "category": "PLL",
+    "algorithms": [
+      "R U' L U2 R' U L' R U' L U2 R' U L'"
+    ],
+    "setupFacelets": "UUUUUUUUUFBBRRRRRRRLLFFFFFFDDDDDDDDDBFFLLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "pll-16",
+    "name": "N perm b",
+    "category": "PLL",
+    "algorithms": [
+      "R' U L' U2 R U' L R' U L' U2 R U' L"
+    ],
+    "setupFacelets": "UUUUUUUUUFFBRRRRRRRRLFFFFFFDDDDDDDDDBBFLLLLLLLLRBBBBBB"
+  },
+  {
+    "id": "pll-17",
+    "name": "R perm a",
+    "category": "PLL",
+    "algorithms": [
+      "R U2 R' U2 R B' R' U' R U R B R2"
+    ],
+    "setupFacelets": "UUUUUUUUURLBRRRRRRBRFFFFFFFDDDDDDDDDFFRLLLLLLLBLBBBBBB"
+  },
+  {
+    "id": "pll-18",
+    "name": "R perm b",
+    "category": "PLL",
+    "algorithms": [
+      "R' U2 R U2 R' F R U R' U' R' F' R2"
+    ],
+    "setupFacelets": "UUUUUUUUUFLRRRRRRRLFLFFFFFFDDDDDDDDDRBBLLLLLLBRFBBBBBB"
+  },
+  {
+    "id": "pll-19",
+    "name": "T perm",
+    "category": "PLL",
+    "algorithms": [
+      "R U R' U' R' F R2 U' R' U' R U R' F'"
+    ],
+    "setupFacelets": "UUUUUUUUUBLFRRRRRRFFRFFFFFFDDDDDDDDDLRLLLLLLLRBBBBBBBB"
+  },
+  {
+    "id": "pll-20",
+    "name": "V perm",
+    "category": "PLL",
+    "algorithms": [
+      "R' U R' d' R' F' R2 U' R' U R' F R F"
+    ],
+    "setupFacelets": "UBUUUUUUUBRFLRFFFFLLRFFBLLLDDDDDDDDDFBBULLBBBRRLRBFRRR"
+  },
+  {
+    "id": "pll-21",
+    "name": "Y perm",
+    "category": "PLL",
+    "algorithms": [
+      "F R U' R' U' R U R' F' R U R' U' R' F R F'",
+      "F R' F R2 U' R' U' R U R' F' R U R' U' F'"
+    ],
+    "setupFacelets": "UUUUUUUUULRRRRRRRRFFBFFFFFFDDDDDDDDDRBLLLLLLLBLFBBBBBB"
+  },
+  {
+    "id": "f2l-1",
+    "name": "F2L 1",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R'"
+    ],
+    "setupFacelets": "UULUUFUUFRRUBRRURRFFDFFUFFFDDRDDDDDDBLLLLLLLLBRRBBBBBB"
+  },
+  {
+    "id": "f2l-2",
+    "name": "F2L 2",
+    "category": "F2L",
+    "algorithms": [
+      "F' U' F"
+    ],
+    "setupFacelets": "RUURUUUUFRBBURRURRFFDFFRFFRDDBDDDDDDFFLLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "f2l-3",
+    "name": "F2L 3",
+    "category": "F2L",
+    "algorithms": [
+      "U' R' U R"
+    ],
+    "setupFacelets": "UUBUUBUULURRRRFRRURRFFFFFFFDDDDDDDDRLLFLLLLLLDBBUBBBBB"
+  },
+  {
+    "id": "f2l-4",
+    "name": "F2L 4",
+    "category": "F2L",
+    "algorithms": [
+      "R U R'"
+    ],
+    "setupFacelets": "FFUUUUUURDRRFRRFRRLLFFFUFFUDDLDDDDDDUBBLLLLLLBRRBBBBBB"
+  },
+  {
+    "id": "f2l-5",
+    "name": "F2L 5",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U R' U2 R U' R'"
+    ],
+    "setupFacelets": "LFLUUUUUFRBFLRRBRRRFDFFUFFUDDRDDDDDDBRFLLLLLLURUBBBBBB"
+  },
+  {
+    "id": "f2l-6",
+    "name": "F2L 6",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U2 R' U2 R U' R'"
+    ],
+    "setupFacelets": "LUFFUUBUFRLRRRRBRRRFDFFUFFLDDUDDDDDDURULLLLLLUBFBBBBBB"
+  },
+  {
+    "id": "f2l-7",
+    "name": "F2L 7",
+    "category": "F2L",
+    "algorithms": [
+      "U R U2 R' U R U' R'"
+    ],
+    "setupFacelets": "LFFUUUFUDFRULRRBRRUBRFFUFFUDDRDDDDDDBFRLLLLLLLRUBBBBBB"
+  },
+  {
+    "id": "f2l-8",
+    "name": "F2L 8",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U R' U R U R'"
+    ],
+    "setupFacelets": "UUBFUUFURDFLBRRURRLLFFFUFFFDDRDDDDDDBRULLLLLLURRBBBBBB"
+  },
+  {
+    "id": "f2l-9",
+    "name": "F2L 9",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U R U' R' U2 R U' R'"
+    ],
+    "setupFacelets": "UUBUUULFRDBLFRRFRRURFFFUFFRDDUDDDDDDBLFLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "f2l-10",
+    "name": "F2L 10",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U' R' U R U R'"
+    ],
+    "setupFacelets": "UUFUUFBURDRRRRRURRRLFFFUFFBDDLDDDDDDFFULLLLLLUBLBBBBBB"
+  },
+  {
+    "id": "f2l-11",
+    "name": "F2L 11",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U2 R' U R U R'"
+    ],
+    "setupFacelets": "BUUUUUUURDBLRRRBRRRLFFFFFFUDDRDDDDDDURFLLLLLLFFLBBBBBB"
+  },
+  {
+    "id": "f2l-12",
+    "name": "F2L 12",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U2 R U R'"
+    ],
+    "setupFacelets": "UUUFUUUUDFBBLRRFRRFFRFFUFFRDDUDDDDDDBRLLLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "f2l-13",
+    "name": "F2L 13",
+    "category": "F2L",
+    "algorithms": [
+      "U F' U' F U' R U R'"
+    ],
+    "setupFacelets": "UUUUUUBFRDRLFRRFRRRUFFFRFFRDDUDDDDDDLLULLLLLLFBBBBBBBB"
+  },
+  {
+    "id": "f2l-14",
+    "name": "F2L 14",
+    "category": "F2L",
+    "algorithms": [
+      "U' R' F R F' R U R'"
+    ],
+    "setupFacelets": "RUFRUFUUBURRURRRRRFFLFFLFFFDDDDDDDDDUULLLLLLLUBBBBBBBB"
+  },
+  {
+    "id": "f2l-15",
+    "name": "F2L 15",
+    "category": "F2L",
+    "algorithms": [
+      "R U R' U2 R U' R' U R U' R'"
+    ],
+    "setupFacelets": "LUFUUUBFFRFRLRRBRRRRDFFUFFLDDUDDDDDDUBULLLLLLURFBBBBBB"
+  },
+  {
+    "id": "f2l-16",
+    "name": "F2L 16",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R' U' F' U F"
+    ],
+    "setupFacelets": "UUFUULBRURUUBRRRRRUFFFFUFFFDDDDDDDDDBFLLLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "f2l-17",
+    "name": "F2L 17",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U R U' R' U R U' R'"
+    ],
+    "setupFacelets": "UUBUUUDUBUBURRRFRRFRLFFFFFRDDUDDDDDDFFRLLLLLLRLLBBBBBB"
+  },
+  {
+    "id": "f2l-18",
+    "name": "F2L 18",
+    "category": "F2L",
+    "algorithms": [
+      "U' R' U R2 U R'"
+    ],
+    "setupFacelets": "FFBUUBRUBURRFRLFRUDRLFFUFFUDDLDDDDDRUBFLLLLLLDRRUBBBBB"
+  },
+  {
+    "id": "f2l-19",
+    "name": "F2L 19",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R2 U' R"
+    ],
+    "setupFacelets": "RUFUUFBBFRRULRBURBRRDFFUFFFDDRDDDDDLBFULLLLLLLRDUBBUBB"
+  },
+  {
+    "id": "f2l-20",
+    "name": "F2L 20",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U' R' U2 R U' R'"
+    ],
+    "setupFacelets": "FUUUUUBUFRRRRRRURRUFDFFFFFLDDFDDDDDDUBLLLLLLLBLRBBBBBB"
+  },
+  {
+    "id": "f2l-21",
+    "name": "F2L 21",
+    "category": "F2L",
+    "algorithms": [
+      "U2 R U R' U R U' R'"
+    ],
+    "setupFacelets": "UUUFUULUDFRRFRRFRRBBRFFUFFUDDLDDDDDDRRULLLLLLBLFBBBBBB"
+  },
+  {
+    "id": "f2l-22",
+    "name": "F2L 22",
+    "category": "F2L",
+    "algorithms": [
+      "U R U2 R' U' R U R'"
+    ],
+    "setupFacelets": "FFDUUUUURUBRLRRLRRFFBFFUFFUDDBDDDDDDURLLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "f2l-23",
+    "name": "F2L 23",
+    "category": "F2L",
+    "algorithms": [
+      "U2 R' U' R U' R' U R"
+    ],
+    "setupFacelets": "LUDBUUUUURRBRRBRRBBLFFFFFFFDDDDDDDDLURRLLLLLLRFFUBBUBB"
+  },
+  {
+    "id": "f2l-24",
+    "name": "F2L 24",
+    "category": "F2L",
+    "algorithms": [
+      "F U R U' R' F' R U' R'"
+    ],
+    "setupFacelets": "UUFUURLLDFFUBRRURRBURFFUFFFDDRDDDDDDBFULLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "f2l-25",
+    "name": "F2L 25",
+    "category": "F2L",
+    "algorithms": [
+      "U' F' U F U R U R'"
+    ],
+    "setupFacelets": "FURUUURFFLLFFRRLRRUUUFFRFFUDDBDDDDDDUBBLLLLLLDRRBBBBBB"
+  },
+  {
+    "id": "f2l-26",
+    "name": "F2L 26",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R' F R' F' R"
+    ],
+    "setupFacelets": "FFLUUUBRURRUBRRRRRRFFFFUFFFDDDDDDDDDLLULLLLLLBUUBBBBBB"
+  },
+  {
+    "id": "f2l-27",
+    "name": "F2L 27",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U F' U' F"
+    ],
+    "setupFacelets": "RUFRUURRLBFDBRRURRUUUFFUFFLDDFDDDDDDFFBLLLLLLRLUBBBBBB"
+  },
+  {
+    "id": "f2l-28",
+    "name": "F2L 28",
+    "category": "F2L",
+    "algorithms": [
+      "R U R' U' F R' F' R"
+    ],
+    "setupFacelets": "UUUUUUBRRFBBURRDRRRFUFFFFFRDDFDDDDDDFLULLLLLLLRLBBBBBB"
+  },
+  {
+    "id": "f2l-29",
+    "name": "F2L 29",
+    "category": "F2L",
+    "algorithms": [
+      "R' F R F' R U' R'"
+    ],
+    "setupFacelets": "UUDUUURRFUBRFRRLRRUURFFRFFUDDBDDDDDDFFBLLLLLLFLLBBBBBB"
+  },
+  {
+    "id": "f2l-30",
+    "name": "F2L 30",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R' U R U' R' U R U' R'"
+    ],
+    "setupFacelets": "BUBUUUUUDFRLRRRFRRFFRFFFFFRDDUDDDDDDRLLLLLLLLUBUBBBBBB"
+  },
+  {
+    "id": "f2l-31",
+    "name": "F2L 31",
+    "category": "F2L",
+    "algorithms": [
+      "U' R' F R F' R U R'"
+    ],
+    "setupFacelets": "RUFRUFUUBURRURRRRRFFLFFLFFFDDDDDDDDDUULLLLLLLUBBBBBBBB"
+  },
+  {
+    "id": "f2l-32",
+    "name": "F2L 32",
+    "category": "F2L",
+    "algorithms": [
+      "U R U R' U2 R U R'"
+    ],
+    "setupFacelets": "UUFUUURURDRURRRBRRFLFFFFFFUDDRDDDDDDLFULLLLLLLBBBBBBBB"
+  },
+  {
+    "id": "f2l-33",
+    "name": "F2L 33",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U2 R' U2 R U R'"
+    ],
+    "setupFacelets": "RUUUUFBUULRLRRRDRRRBBFFUFFRDDFDDDDDDFLULLLLLLFFUBBBBBB"
+  },
+  {
+    "id": "f2l-34",
+    "name": "F2L 34",
+    "category": "F2L",
+    "algorithms": [
+      "U R U' R' U' R U R'"
+    ],
+    "setupFacelets": "FFLUUURUUFFUBRRURRDRLFFUFFRDDBDDDDDDULFLLLLLLBRRBBBBBB"
+  },
+  {
+    "id": "f2l-35",
+    "name": "F2L 35",
+    "category": "F2L",
+    "algorithms": [
+      "U' R U R' U R U R'"
+    ],
+    "setupFacelets": "UUBFUUFURDFLBRRURRLLFFFUFFFDDRDDDDDDBRULLLLLLURRBBBBBB"
+  },
+  {
+    "id": "f2l-36",
+    "name": "F2L 36",
+    "category": "F2L",
+    "algorithms": [
+      "R2 U R2 U R2 U2 R2"
+    ],
+    "setupFacelets": "UUUUUUUUDFBFRRRBRRBFRFFFFFLDDUDDDDDDFRRLLLLLLRLLBBBBBB"
+  },
+  {
+    "id": "f2l-37",
+    "name": "F2L 37",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' F R U R' U' F' R U2 R'"
+    ],
+    "setupFacelets": "LFFRUUUUUBFDURRFRRLLRFFBFFRDDUDDDDDDUUBLLLLLLRRFBBBBBB"
+  },
+  {
+    "id": "f2l-38",
+    "name": "F2L 38",
+    "category": "F2L",
+    "algorithms": [
+      "R U R' U R U' R' U2 R U' R'"
+    ],
+    "setupFacelets": "RFBUUUFUUFBLLRRBRRRRLFFUFFUDDRDDDDDDFFDLLLLLLURUBBBBBB"
+  },
+  {
+    "id": "f2l-39",
+    "name": "F2L 39",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U' R U R' U2 R U' R'"
+    ],
+    "setupFacelets": "UULUUUUUBUBFRRRFRRBLLFFFFFDDDRDDDDDDRFRLLLLLLURFBBBBBB"
+  },
+  {
+    "id": "f2l-40",
+    "name": "F2L 40",
+    "category": "F2L",
+    "algorithms": [
+      "R U R' F' R U R' U' R' F R2 U' R'"
+    ],
+    "setupFacelets": "UUUUUUUUURLLRRRRRRLFFFFFFFFDDDDDDDDDBBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "f2l-41",
+    "name": "F2L 41",
+    "category": "F2L",
+    "algorithms": [
+      "R U' R' U R U' R' U2 F' U' F"
+    ],
+    "setupFacelets": "UURUURUUFLUFFRRRRRRFUFFRFFBDDUDDDDDDLLFLLLLLLDBBBBBBBB"
+  },
+  {
+    "id": "trigger-1",
+    "name": "Sexy move",
+    "category": "Triggers",
+    "algorithms": [
+      "R U R' U'"
+    ],
+    "setupFacelets": "RFUUUUUURDBBRRRRRRFFFFFUFFUDDFDDDDDDULLLLLLLLLRBBBBBBB"
+  },
+  {
+    "id": "trigger-2",
+    "name": "Sledgehammer",
+    "category": "Triggers",
+    "algorithms": [
+      "R' F R F'"
+    ],
+    "setupFacelets": "UULUUFRRFRRFURRURRUUDFFFFFFDDRDDDDDDLLBLLLLLLUBBBBBBBB"
+  },
+  {
+    "id": "trigger-3",
+    "name": "Hedgeslammer",
+    "category": "Triggers",
+    "algorithms": [
+      "F R' F' R"
+    ],
+    "setupFacelets": "UUFUUFBRRDUURRRRRRRFFFFUFFUDDFDDDDDDLLULLLLLLLBBBBBBBB"
+  },
+  {
+    "id": "trigger-4",
+    "name": "Sune",
+    "category": "Triggers",
+    "algorithms": [
+      "R U R' U R U2 R'"
+    ],
+    "setupFacelets": "RUFUUUUULBBURRRRRRBFUFFFFFFDDDDDDDDDFRRLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "trigger-5",
+    "name": "Anti-Sune",
+    "category": "Triggers",
+    "algorithms": [
+      "R U2 R' U' R U' R'",
+      "R U R' U R U2 R'"
+    ],
+    "setupFacelets": "FUUUUURUBULLRRRRRRUFLFFFFFFDDDDDDDDDUBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "trigger-6",
+    "name": "Niklas",
+    "category": "Triggers",
+    "algorithms": [
+      "R U' L' U R' U' L"
+    ],
+    "setupFacelets": "BUFUUUUULBBURRRRRRRRUFFFFFFDDDDDDDDDRFFLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "trigger-7",
+    "name": "Left sexy",
+    "category": "Triggers",
+    "algorithms": [
+      "L' U' L U"
+    ],
+    "setupFacelets": "UFLUUULUURRURRRRRRFFFUFFUFFFDDDDDDDDBBDLLLLLLBLRBBBBBB"
+  }
+]

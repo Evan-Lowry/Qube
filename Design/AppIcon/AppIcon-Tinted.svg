@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Qube tinted appearance app icon</title>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="900" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#343A46"/><stop offset="1" stop-color="#0E1117"/>
+    </linearGradient>
+    <linearGradient id="top" x1="300" y1="250" x2="720" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#CED3DC"/>
+    </linearGradient>
+    <linearGradient id="left" x1="230" y1="360" x2="520" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4CBD6"/><stop offset="1" stop-color="#777F8E"/>
+    </linearGradient>
+    <linearGradient id="right" x1="510" y1="510" x2="810" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9DA5B1"/><stop offset="1" stop-color="#515866"/>
+    </linearGradient>
+    <filter id="shadow" x="130" y="110" width="770" height="800" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="t"><path d="M512 191L796 355L512 519L228 355Z"/></clipPath>
+    <clipPath id="l"><path d="M228 355L512 519V847L228 683Z"/></clipPath>
+    <clipPath id="r"><path d="M512 519L796 355V683L512 847Z"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <ellipse cx="512" cy="824" rx="290" ry="84" fill="#000000" opacity="0.28"/>
+  <g filter="url(#shadow)">
+    <path d="M512 191L796 355V683L512 847L228 683V355Z" fill="#151922" stroke="#080A0F" stroke-width="28" stroke-linejoin="round"/>
+    <path d="M512 191L796 355L512 519L228 355Z" fill="url(#top)"/>
+    <path d="M228 355L512 519V847L228 683Z" fill="url(#left)"/>
+    <path d="M512 519L796 355V683L512 847Z" fill="url(#right)"/>
+    <g fill="none" stroke="#161A22" stroke-opacity="0.32" stroke-width="12" stroke-linecap="round">
+      <g clip-path="url(#t)"><path d="M417.3 245.7L701.3 409.7M322.7 300.3L606.7 464.3M606.7 245.7L322.7 409.7M701.3 300.3L417.3 464.3"/></g>
+      <g clip-path="url(#l)"><path d="M322.7 409.7V737.7M417.3 464.3V792.3M228 464.3L512 628.3M228 573.7L512 737.7"/></g>
+      <g clip-path="url(#r)"><path d="M606.7 464.3V792.3M701.3 409.7V737.7M512 628.3L796 464.3M512 737.7L796 573.7"/></g>
+    </g>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="68" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="500" cy="514" r="156"/>
+    <path d="M592 606L688 702"/>
+  </g>
+</svg>
